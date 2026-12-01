@@ -1,0 +1,164 @@
+msgid "mon"
+msgstr "Lun"
+
+msgid "tue"
+msgstr "Mar"
+
+msgid "wed"
+msgstr "Mié"
+
+msgid "thu"
+msgstr "Jue"
+
+msgid "fri"
+msgstr "Vie"
+
+msgid "sat"
+msgstr "Sáb"
+
+msgid "sun"
+msgstr "Sol"
+
+msgid "steps"
+msgstr "Pasos"
+
+msgid "battery"
+msgstr "Batería"
+
+msgid "sleep"
+msgstr "Sueño"
+
+msgid "time"
+msgstr "Hora"
+
+msgid "empty"
+msgstr "Vacío"
+
+msgid "date"
+msgstr "Fecha"
+
+msgid "calories"
+msgstr "Calorías"
+
+msgid "heart"
+msgstr "Pulso"
+
+msgid "pai"
+msgstr "PAI"
+
+msgid "pai total"
+msgstr "PAI total"
+
+msgid "weather"
+msgstr "Clima"
+
+msgid "cloudy"
+msgstr "Nublado"
+
+msgid "shower"
+msgstr "Chubascos"
+
+msgid "snow_shower"
+msgstr "Nieve"
+
+msgid "sunny"
+msgstr "Soleado"
+
+msgid "overcast"
+msgstr "Cubierto"
+
+msgid "light_rain"
+msgstr "Lluvia"
+
+msgid "light_snow"
+msgstr "Nieve"
+
+msgid "moderate_rain"
+msgstr "Lluvia"
+
+msgid "moderate_snow"
+msgstr "Nieve"
+
+msgid "heavy_snow"
+msgstr "Nevada intensa"
+
+msgid "heavy_rain"
+msgstr "Lluvia intensa"
+
+msgid "sandstorm"
+msgstr "Tormenta de arena"
+
+msgid "sleet"
+msgstr "Aguanieve"
+
+msgid "fog"
+msgstr "Niebla"
+
+msgid "haze"
+msgstr "Bruma"
+
+msgid "thundershower"
+msgstr "Tormenta eléctrica"
+
+msgid "snowstorm"
+msgstr "Ventisca"
+
+msgid "dust"
+msgstr "Polvo"
+
+msgid "extraordinary_rainstorm"
+msgstr "Lluvia torrencial"
+
+msgid "rain_with_hail"
+msgstr "Granizo"
+
+msgid "thundershowers_with_hail"
+msgstr "Tormenta con granizo"
+
+msgid "heavy_rainstorm"
+msgstr "Lluvia torrencial"
+
+msgid "sand_blowing"
+msgstr "Viento con arena"
+
+msgid "strong_sandstorm"
+msgstr "Tormenta de arena"
+
+msgid "rainstorm"
+msgstr "Tormenta"
+
+msgid "cloudy_at_night"
+msgstr "Nublado"
+
+msgid "shower_at_night"
+msgstr "Chubascos"
+
+msgid "clear_night"
+msgstr "Despejado"
+
+msgid "sunset"
+msgstr "Puesta de sol"
+
+msgid "sunrise"
+msgstr "Salida del sol"
+
+msgid "biocharge"
+msgstr "BioCharge"
+
+msgid "recovery time"
+msgstr "Recuperación"
+
+msgid "hours"
+msgstr "Horas"
+
+msgid "readiness"
+msgstr "Preparación"
+
+msgid "alarm time"
+msgstr "Hora de alarma"
+
+msgid "alarm"
+msgstr "Alarma"
+
+msgid "world clock"
+msgstr "Reloj mundial"

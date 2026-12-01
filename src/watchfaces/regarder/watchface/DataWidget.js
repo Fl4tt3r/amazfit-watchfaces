@@ -12,22 +12,38 @@ export class DataWidget {
     primaryDataType,
     primaryDataUnits = false,
     primaryPadding,
+    width = WIDGET_WIDTH,
+    height = WIDGET_HEIGHT,
+    primaryTextSize,
+    secondaryTextSize,
+    primaryY,
+    primaryHeight,
+    secondaryHeight,
   }) {
     this._group = hmUI.createWidget(hmUI.widget.GROUP, {
       x,
       y,
-      w: WIDGET_WIDTH,
-      h: WIDGET_HEIGHT,
+      w: width,
+      h: height,
     });
 
     this._secondaryText = this._group.createWidget(
       hmUI.widget.TEXT,
-      SECONDARY_TEXT_PROPS,
+      {
+        ...SECONDARY_TEXT_PROPS,
+        w: width,
+        h: secondaryHeight ?? SECONDARY_TEXT_PROPS.h,
+        text_size: secondaryTextSize ?? SECONDARY_TEXT_PROPS.text_size,
+      },
     );
 
     if (primaryDataType) {
       this._primaryText = this._group.createWidget(hmUI.widget.TEXT_FONT, {
         ...PRIMARY_TEXT_PROPS,
+        w: width,
+        h: primaryHeight ?? PRIMARY_TEXT_PROPS.h,
+        y: primaryY ?? PRIMARY_TEXT_PROPS.y,
+        text_size: primaryTextSize ?? PRIMARY_TEXT_PROPS.text_size,
         type: primaryDataType,
         unit_type: primaryDataUnits ? 1 : 0,
         padding: primaryPadding,
@@ -35,6 +51,10 @@ export class DataWidget {
     } else {
       this._primaryText = this._group.createWidget(hmUI.widget.TEXT, {
         ...PRIMARY_TEXT_PROPS,
+        w: width,
+        h: primaryHeight ?? PRIMARY_TEXT_PROPS.h,
+        y: primaryY ?? PRIMARY_TEXT_PROPS.y,
+        text_size: primaryTextSize ?? PRIMARY_TEXT_PROPS.text_size,
         text: '',
       });
     }

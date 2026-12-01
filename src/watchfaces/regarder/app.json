@@ -2,18 +2,18 @@
   "configVersion": "v3",
   "app": {
     "appId": 1107165,
-    "appName": "Regarder",
+    "appName": "Regarder Sin Anillo",
     "appType": "watchface",
     "version": {
-      "code": 4,
-      "name": "1.2.1"
+      "code": 5,
+      "name": "1.2.2"
     },
     "icon": "icon.png",
     "vender": "novvember",
     "cover": [
       "cover.png"
     ],
-    "description": "Regarder watchface. Source code here: https://github.com/novvember/amazfit-watchfaces"
+    "description": "Esfera Regarder personalizada en español. Código fuente basado en https://github.com/novvember/amazfit-watchfaces"
   },
   "runtime": {
     "apiVersion": {
@@ -44,12 +44,15 @@
   },
   "i18n": {
     "en-US": {
-      "appName": "Regarder"
+      "appName": "Regarder Sin Anillo"
     },
     "ru-RU": {
-      "appName": "Regarder"
+      "appName": "Regarder Sin Anillo"
+    },
+    "es-ES": {
+      "appName": "Regarder Sin Anillo"
     }
   },
-  "defaultLanguage": "en-US",
+  "defaultLanguage": "es-ES",
   "debug": false
 }
