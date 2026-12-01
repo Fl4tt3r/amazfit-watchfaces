@@ -5,8 +5,8 @@
     "appName": "Regarder Sin Anillo",
     "appType": "watchface",
     "version": {
-      "code": 5,
-      "name": "1.2.2"
+      "code": 6,
+      "name": "1.2.3"
     },
     "icon": "icon.png",
     "vender": "novvember",
